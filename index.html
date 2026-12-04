@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#173c2b" />
+<title>আমারকৃষি — মাঠ থেকে বাজারে, ন্যায্য পথে</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--forest:#173c2b;--forest2:#24563c;--leaf:#6c9b52;--lime:#d9e8a8;--cream:#f7f8f2;--paper:#fff;--ink:#17231c;--muted:#748078;--line:#e7ece5;--gold:#d9a441;--red:#c76c5c;--shadow:0 18px 50px rgba(23,60,43,.09)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif}h1,h2,h3,h4{font-family:Manrope,sans-serif;letter-spacing:-.04em}button,a{font:inherit}button{cursor:pointer}.hidden{display:none!important}.container{width:min(1180px,calc(100% - 48px));margin:auto}
+.nav{height:78px;display:flex;align-items:center;justify-content:space-between;position:absolute;top:0;left:0;right:0;z-index:5;color:white}.brand{display:flex;align-items:center;gap:11px;font:800 20px Manrope}.brand-mark{width:35px;height:35px;border-radius:12px;background:#d9e8a8;color:#173c2b;display:grid;place-items:center;font-size:19px}.nav-links{display:flex;gap:30px;align-items:center;font-size:13px;color:#e8eee8}.nav-links a{color:inherit;text-decoration:none}.nav-actions{display:flex;gap:10px;align-items:center}.btn{border:0;border-radius:10px;padding:12px 18px;font-weight:700;font-size:13px;transition:.2s}.btn:hover{transform:translateY(-2px)}.btn-light{background:#fff;color:var(--forest)}.btn-green{background:var(--forest);color:white}.btn-outline{background:transparent;border:1px solid rgba(255,255,255,.5);color:white}.btn-soft{background:#edf3e8;color:var(--forest)}.hero{min-height:720px;position:relative;display:flex;align-items:center;color:white;background:linear-gradient(90deg,rgba(10,34,22,.84) 0%,rgba(12,40,25,.63) 48%,rgba(12,40,25,.13) 100%),url('assets/farmers.webp') center 48%/cover no-repeat}.hero:after{content:"";position:absolute;inset:auto 0 0;height:170px;background:linear-gradient(transparent,var(--cream))}.hero-content{position:relative;z-index:1;padding-top:70px;max-width:690px}.eyebrow{display:inline-flex;align-items:center;gap:9px;text-transform:uppercase;letter-spacing:.16em;font-size:10px;font-weight:700;color:#d9e8a8}.eyebrow:before{content:"";width:25px;height:1px;background:#d9e8a8}.hero h1{font-size:clamp(48px,6.5vw,78px);line-height:1.02;margin:22px 0 22px;font-weight:800}.hero h1 span{color:#d9e8a8}.hero p{max-width:540px;color:#e1e9e1;font-size:16px;line-height:1.8;margin-bottom:30px}.hero-buttons{display:flex;gap:12px;flex-wrap:wrap}.hero-note{display:flex;gap:26px;margin-top:48px;color:#dfe8df;font-size:11px}.hero-note span{display:flex;align-items:center;gap:8px}.dot{width:6px;height:6px;border-radius:50%;background:#d9e8a8}
+.section{padding:94px 0}.section-head{max-width:650px;margin-bottom:42px}.kicker{color:var(--leaf);font-size:10px;font-weight:800;letter-spacing:.18em;text-transform:uppercase}.section h2{font-size:clamp(32px,4vw,48px);line-height:1.12;margin:14px 0}.section-head p{color:var(--muted);line-height:1.8;font-size:14px}.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.feature{background:#fff;border:1px solid var(--line);border-radius:17px;padding:27px;min-height:220px;box-shadow:0 8px 25px rgba(23,60,43,.025)}.feature-icon{width:43px;height:43px;border-radius:13px;background:#edf3e8;color:var(--forest);display:grid;place-items:center;font-size:20px}.feature h3{font-size:18px;margin:22px 0 9px}.feature p{font-size:13px;color:var(--muted);line-height:1.7;margin:0}.split{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.split-visual{border-radius:22px;overflow:hidden;min-height:420px;background:linear-gradient(0deg,rgba(18,49,32,.1),rgba(18,49,32,.1)),url('assets/farmers.webp') center/cover;position:relative}.visual-chip{position:absolute;left:22px;bottom:22px;background:white;border-radius:13px;padding:16px 18px;box-shadow:var(--shadow);font-size:12px}.visual-chip b{display:block;font:800 23px Manrope;color:var(--forest)}.steps{display:grid;gap:19px;margin-top:28px}.step{display:flex;gap:15px}.step-num{flex:none;width:32px;height:32px;border-radius:50%;background:#e8f0df;color:var(--forest);display:grid;place-items:center;font-weight:800;font-size:12px}.step h4{font-size:14px;margin:1px 0 5px}.step p{font-size:12px;color:var(--muted);line-height:1.6;margin:0}.impact{background:#173c2b;color:white}.impact .kicker{color:#d9e8a8}.impact .section-head p{color:#c7d5ca}.impact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.impact-card{padding:24px;border:1px solid rgba(255,255,255,.16);border-radius:15px}.impact-card strong{font:800 32px Manrope;color:#d9e8a8}.impact-card h3{font-size:15px;margin:12px 0 6px}.impact-card p{font-size:12px;color:#c7d5ca;line-height:1.65;margin:0}.cta{padding:68px 0;background:#e9efdf}.cta-inner{display:flex;align-items:center;justify-content:space-between;gap:25px}.cta h2{font-size:36px;margin:0 0 8px}.cta p{color:var(--muted);font-size:13px;margin:0}.footer{background:#102d20;color:#c2d0c5;padding:30px 0;font-size:11px}.footer-inner{display:flex;justify-content:space-between;gap:20px;align-items:center}.footer .brand{color:white;font-size:16px}
+/* dashboard */
+#app{min-height:100vh;background:#f5f7f3}.dash-shell{display:flex;min-height:100vh}.sidebar{width:245px;background:#173c2b;color:#dce7dd;padding:24px 15px;display:flex;flex-direction:column;flex:none}.sidebar .brand{padding:0 12px 30px;color:white}.side-label{font-size:9px;text-transform:uppercase;letter-spacing:.16em;color:#8eaa96;padding:14px 13px 8px}.side-link{width:100%;border:0;background:transparent;color:#c7d6cb;text-align:left;padding:11px 13px;border-radius:9px;font-size:12px;display:flex;gap:12px;align-items:center;margin:2px 0}.side-link:hover,.side-link.active{background:#2a5940;color:white}.side-link .ico{width:17px;text-align:center;font-size:15px}.sidebar-bottom{margin-top:auto;border-top:1px solid #345b43;padding:18px 12px 0;font-size:11px;color:#a9bcae;line-height:1.7}.main{flex:1;min-width:0}.topbar{height:70px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 32px}.crumb{font-size:12px;color:var(--muted)}.crumb b{color:var(--ink)}.top-right{display:flex;align-items:center;gap:18px}.demo-pill{font-size:10px;color:#80601b;background:#fbf1d9;padding:7px 10px;border-radius:20px;font-weight:700}.avatar{width:33px;height:33px;border-radius:50%;background:#e4eddf;color:var(--forest);display:grid;place-items:center;font-weight:800;font-size:11px}.dash-content{padding:29px 32px 45px;max-width:1500px;margin:auto}.page-head{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;margin-bottom:24px}.page-head h1{font-size:27px;margin:0 0 6px}.page-head p{font-size:12px;color:var(--muted);margin:0}.page-actions{display:flex;gap:9px}.small-btn{border:1px solid var(--line);background:white;padding:9px 13px;border-radius:8px;font-size:11px;font-weight:700;color:var(--forest)}.kpi-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin-bottom:18px}.kpi{background:white;border:1px solid var(--line);border-radius:13px;padding:17px 18px}.kpi-top{display:flex;justify-content:space-between;color:var(--muted);font-size:10px}.kpi-icon{width:27px;height:27px;background:#eff4eb;border-radius:8px;display:grid;place-items:center;color:var(--forest)}.kpi strong{display:block;font:800 25px Manrope;margin:12px 0 5px}.trend{font-size:10px;color:#54834e}.trend.down{color:#bd725b}.dash-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:15px;margin-bottom:15px}.panel{background:white;border:1px solid var(--line);border-radius:13px;padding:19px;min-width:0}.panel-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:17px;gap:12px}.panel-head h3{font-size:14px;margin:0}.muted-link{font-size:10px;color:#63865b;text-decoration:none;font-weight:700}.chart-legend{display:flex;gap:16px;font-size:10px;color:var(--muted)}.legend-dot{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:5px;background:#6c9b52}.legend-dot.gold{background:#d9a441}.chart{height:190px;width:100%;position:relative}.chart svg{width:100%;height:100%;overflow:visible}.chart-labels{display:flex;justify-content:space-between;color:#9aa49c;font-size:9px;margin-top:4px}.demand-list{display:grid;gap:13px}.demand-row{display:flex;justify-content:space-between;align-items:center;gap:10px}.demand-info{display:flex;align-items:center;gap:10px}.crop-icon{width:35px;height:35px;background:#eff4eb;border-radius:10px;display:grid;place-items:center;font-size:17px}.demand-info b{font-size:11px;display:block}.demand-info small{font-size:9px;color:var(--muted)}.demand-qty{text-align:right;font-size:11px;font-weight:700}.demand-qty small{display:block;color:var(--muted);font-size:9px;font-weight:400}.status{display:inline-block;padding:5px 8px;border-radius:20px;font-size:9px;font-weight:700;background:#edf4e9;color:#4f7a46;white-space:nowrap}.status.pending{background:#fbf1d9;color:#96701f}.status.transit{background:#e9f0fa;color:#5575a0}.status.closed{background:#f0f1ef;color:#747d76}.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;white-space:nowrap}th{text-align:left;font-size:9px;color:#8b968e;font-weight:700;padding:10px 9px;border-bottom:1px solid var(--line)}td{font-size:10px;padding:13px 9px;border-bottom:1px solid #f0f2ee}tr:last-child td{border-bottom:0}.person{display:flex;align-items:center;gap:8px}.person-avatar{width:27px;height:27px;border-radius:9px;background:#eaf0e5;color:var(--forest);display:grid;place-items:center;font-size:9px;font-weight:800}.person b{font-size:10px;display:block}.person small{font-size:9px;color:var(--muted)}.progress{height:6px;background:#edf0eb;border-radius:8px;overflow:hidden;width:100%;margin-top:8px}.progress span{height:100%;display:block;background:#719b5b;border-radius:8px}.mini-stat{display:flex;justify-content:space-between;font-size:10px;margin:12px 0 6px}.section-view{display:none}.section-view.active{display:block}.search{border:1px solid var(--line);border-radius:8px;padding:9px 11px;font-size:11px;outline:none;min-width:190px}.search:focus{border-color:#91ad7c}.toolbar{display:flex;justify-content:space-between;gap:10px;margin-bottom:14px;flex-wrap:wrap}.match-layout{display:grid;grid-template-columns:1fr 310px;gap:15px}.select-row{display:flex;align-items:center;gap:10px}.select-row input{accent-color:var(--forest)}.summary-box{background:#f4f7f1;border-radius:11px;padding:15px;margin-bottom:12px}.summary-box small{font-size:9px;color:var(--muted)}.summary-box strong{display:block;font:800 25px Manrope;margin:5px 0;color:var(--forest)}.summary-box p{font-size:10px;color:var(--muted);margin:0}.field{display:grid;gap:6px;margin:12px 0}.field label{font-size:10px;font-weight:700;color:#58645b}.field input,.field select{width:100%;border:1px solid var(--line);border-radius:8px;padding:10px;font-size:11px;background:white}.toast{position:fixed;right:22px;bottom:22px;background:#173c2b;color:white;padding:13px 18px;border-radius:10px;font-size:12px;box-shadow:var(--shadow);z-index:20;opacity:0;transform:translateY(12px);transition:.25s;pointer-events:none}.toast.show{opacity:1;transform:translateY(0)}.mobile-menu{display:none}
+@media(max-width:900px){.nav-links{display:none}.feature-grid{grid-template-columns:repeat(2,1fr)}.split{gap:30px}.sidebar{width:205px}.dash-content{padding:24px 20px}.topbar{padding:0 20px}.kpi-grid{grid-template-columns:repeat(2,1fr)}.dash-grid{grid-template-columns:1fr}.match-layout{grid-template-columns:1fr}}
+@media(max-width:650px){.container{width:min(100% - 32px,1180px)}.nav{height:66px}.nav-actions .btn-outline{display:none}.hero{min-height:690px;background-position:58% center}.hero-content{padding-top:60px}.hero h1{font-size:49px}.hero-note{gap:12px;flex-direction:column;margin-top:30px}.section{padding:66px 0}.feature-grid,.impact-grid,.split{grid-template-columns:1fr}.split-visual{min-height:300px;order:2}.cta-inner{display:block}.cta-inner .btn{margin-top:20px}.footer-inner{align-items:flex-start;flex-direction:column}.sidebar{position:fixed;z-index:15;left:-250px;top:0;bottom:0;transition:.25s;width:235px;box-shadow:var(--shadow)}.sidebar.open{left:0}.mobile-menu{display:inline-flex;border:0;background:transparent;font-size:20px;margin-right:10px}.topbar{height:62px;padding:0 14px}.crumb{display:flex;align-items:center}.top-right{gap:8px}.dash-content{padding:22px 13px}.page-head{display:block}.page-actions{margin-top:14px}.page-head h1{font-size:24px}.kpi{padding:13px}.kpi strong{font-size:22px}.kpi-grid{gap:8px}.panel{padding:14px}.toolbar .search{width:100%}.toolbar{display:grid}.hero-buttons .btn{padding:12px 14px}}
+
+.home-return{padding:8px 11px;font-size:10px;background:#eef4eb;border-color:#e4ecdf;color:#28563b}
+.crumb-sep{color:#aab3ac}
+.feature-photo{position:relative;overflow:hidden;padding-top:18px}
+.feature-photo img{width:100%;height:108px;object-fit:cover;border-radius:11px;margin-bottom:5px}
+.feature-photo .feature-icon{display:none}
+.modal-backdrop{position:fixed;inset:0;background:rgba(13,34,22,.48);z-index:40;display:none;align-items:center;justify-content:center;padding:18px}
+.modal-backdrop.open{display:flex}
+.modal-card{width:min(620px,100%);max-height:90vh;overflow:auto;background:white;border-radius:17px;padding:24px;box-shadow:0 25px 80px rgba(0,0,0,.2)}
+.modal-head{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:18px}
+.modal-head h2{font-size:24px;margin:7px 0 0}
+.modal-close{border:0;background:#f0f3ed;border-radius:9px;width:33px;height:33px;font-size:22px;color:#526257}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 13px}
+.form-grid .field{margin:8px 0}
+.form-grid input,.form-grid select{min-width:0}
+.modal-actions{display:flex;justify-content:flex-end;gap:9px;margin-top:17px;padding-top:15px;border-top:1px solid var(--line)}
+.saved-panel{margin-bottom:15px}
+@media(max-width:650px){.home-return{font-size:9px;padding:7px 8px}.form-grid{grid-template-columns:1fr}.modal-card{padding:18px}}
+
+</style>
+</head>
+<body>
+<div id="landing">
+  <nav class="nav container">
+    <div class="brand"><span class="brand-mark">✳</span> আমারকৃষি</div>
+    <div class="nav-links"><a href="#how">যেভাবে কাজ করে</a><a href="#features">প্ল্যাটফর্ম</a><a href="#impact">আমাদের প্রভাব</a></div>
+    <div class="nav-actions"><button class="btn btn-outline" onclick="showDashboard()">ব্যবসায়ী প্যানেল ↗</button><button class="btn btn-light" onclick="showDashboard()">ড্যাশবোর্ড দেখুন</button></div>
+  </nav>
+  <header class="hero">
+    <div class="container hero-content">
+      <div class="eyebrow">মাঠ থেকে বাজারে ন্যায্য সংযোগ</div>
+      <h1>ভালো ফসল।<br><span>ন্যায্য বেচাকেনা।</span><br>সমৃদ্ধ কৃষি।</h1>
+      <p>যাঁরা ফসল ফলান, তাঁদের সঙ্গে বাজারের ব্যবসায়ীদের সরাসরি সংযোগ গড়ে তুলি। স্বচ্ছতা, সহজ বাজার-সুবিধা ও বিশ্বাসের ভিত্তিতে কৃষিপণ্যের সরবরাহব্যবস্থা সমন্বয় করি।</p>
+      <div class="hero-buttons"><button class="btn btn-light" onclick="showDashboard()">প্ল্যাটফর্ম ঘুরে দেখুন ↗</button><a class="btn btn-outline" href="#how" style="text-decoration:none">যেভাবে কাজ করে দেখুন</a></div>
+      <div class="hero-note"><span><i class="dot"></i> কৃষকদের জন্য সম্পূর্ণ বিনামূল্যে</span><span><i class="dot"></i> ব্যবসায়ীদের জন্য সহজ পণ্য সংগ্রহ</span><span><i class="dot"></i> বাংলাদেশের কৃষিব্যবস্থার উপযোগী</span></div>
+    </div>
+  </header>
+  <section class="section" id="features">
+    <div class="container">
+      <div class="section-head"><div class="kicker">একটি সংযুক্ত ব্যবস্থা</div><h2>ফসল তোলা থেকে ক্রেতার কাছে পৌঁছানো—সব ধাপে সমন্বয়।</h2><p>আমারকৃষি ছোট ছোট কৃষকের সরবরাহকে বড় ক্রেতার চাহিদার সঙ্গে মিলিয়ে সংগ্রহ ও সরবরাহের কাজ সহজ করে। এতে অংশ নিতে কৃষকদের কোনো টাকা দিতে হয় না।</p></div>
+      <div class="feature-grid">
+        <article class="feature feature-photo"><img src="assets/fresh-vegetables.webp" alt="Fresh harvested vegetables"><div class="feature-icon">🌾</div><h3>কৃষক ও ফসলের তথ্য</h3><p>কোন কৃষকের কাছে কী ফসল, কতটুকু আছে, কোথায় আছে এবং সম্ভাব্য দাম—সব তথ্য এক জায়গায়।</p></article>
+        <article class="feature feature-photo"><img src="assets/potatoes.webp" alt="Freshly harvested potatoes"><div class="feature-icon">🧺</div><h3>চাহিদা অনুযায়ী ফসল সংগ্রহ</h3><p>ক্রেতার চাহিদা অনুযায়ী একাধিক কৃষকের কাছ থেকে ফসল সংগ্রহের পরিকল্পনা তৈরি করুন।</p></article>
+        <article class="feature"><div class="feature-icon">⚖️</div><h3>তথ্য ও মান যাচাই</h3><p>চুক্তির পরিমাণ, ফসলের মান, প্রকৃত ওজন এবং কোনো সমস্যা হলে তার তথ্য সংরক্ষণ করুন।</p></article>
+        <article class="feature"><div class="feature-icon">🚚</div><h3>পরিবহন ও সরবরাহ ব্যবস্থাপনা</h3><p>ফসল সংগ্রহ, গাড়ি বরাদ্দ এবং পণ্য পৌঁছানোর অগ্রগতি এক জায়গা থেকে দেখুন।</p></article>
+        <article class="feature"><div class="feature-icon">📈</div><h3>বাজারদর ও তথ্য</h3><p>বিভিন্ন এলাকার সম্ভাব্য বাজারদর, চাহিদা ও সংগ্রহের খরচ তুলনা করুন।</p></article>
+        <article class="feature"><div class="feature-icon">🤝</div><h3>সবার জন্য ন্যায্য অংশগ্রহণ</h3><p>কৃষকেরা বিনামূল্যে ব্যবহার করবেন। ফসল সংগ্রহ ও ব্যবস্থাপনার সেবার জন্য ব্যবসায়ীরা মূল্য দেবেন।</p></article>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="how" style="background:#eef2e9">
+    <div class="container split">
+      <div class="split-visual"><div class="visual-chip"><b>1,000 kg</b>এক ক্রেতার চাহিদা, একাধিক কৃষকের সরবরাহে পূরণ</div></div>
+      <div><div class="kicker">যেভাবে কাজ করে</div><h2>ছোট ছোট ফসলের পরিমাণ।<br>একসঙ্গে নির্ভরযোগ্য সরবরাহ।</h2><p style="font-size:13px;line-height:1.8;color:var(--muted)">A retailer needs 1,000 kg of potatoes. Instead of searching for one large supplier, আমারকৃষি helps an operations team coordinate several nearby farmers into one verified procurement order.</p>
+        <div class="steps">
+          <div class="step"><span class="step-num">01</span><div><h4>কৃষকেরা ফসলের তথ্য জানান</h4><p>ভবিষ্যতে কৃষকেরা সাধারণ ফোনকলের মাধ্যমে ফসলের পরিমাণ ও প্রাপ্যতার তথ্য জানাতে পারবেন। স্মার্টফোন বা অ্যাপ লাগবে না।</p></div></div>
+          <div class="step"><span class="step-num">02</span><div><h4>ক্রেতারা চাহিদা জানান</h4><p>ব্যবসায়ীরা কোন ফসল, কত পরিমাণ, কী মান, সম্ভাব্য দাম ও কোথায় পৌঁছাতে হবে—তা জানান।</p></div></div>
+          <div class="step"><span class="step-num">03</span><div><h4>চাহিদার সঙ্গে ফসল মেলানো হয়</h4><p>দায়িত্বপ্রাপ্ত দল উপযুক্ত কৃষকদের তথ্য যাচাই করে একসঙ্গে ফসল সংগ্রহের পরিকল্পনা করে।</p></div></div>
+          <div class="step"><span class="step-num">04</span><div><h4>ফসল সংগ্রহ ও পৌঁছে দেওয়া</h4><p>ফসলের মান, ওজন, পরিবহন ও লেনদেনের হিসাব সংরক্ষণ করা হয়।</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section impact" id="impact">
+    <div class="container">
+      <div class="section-head"><div class="kicker">টেকসই উন্নয়ন লক্ষ্যমাত্রা · লক্ষ্য ২</div><h2>বাজারে পৌঁছানোর সুযোগও কৃষির গুরুত্বপূর্ণ অবকাঠামো।</h2><p>আমাদের কাজের সঙ্গে জাতিসংঘের টেকসই উন্নয়ন লক্ষ্যমাত্রা ২-এর ২.৩ নম্বর লক্ষ্যটি সরাসরি সম্পর্কিত—ক্ষুদ্র খাদ্য উৎপাদকদের বাজারে প্রবেশের সুযোগ বাড়ানো। সময়মতো বাজারতথ্য পৌঁছে দেওয়ার মাধ্যমে ২.c লক্ষ্যেও সহায়তা করতে পারে।</p></div>
+      <div class="impact-grid">
+        <div class="impact-card"><strong>2.3</strong><h3>ক্ষুদ্র কৃষকের আয়</h3><p>ক্ষুদ্র কৃষকদের বাণিজ্যিক ক্রেতার সঙ্গে যুক্ত করে বাজারে প্রবেশ ও ন্যায্য দর পাওয়ার সুযোগ বাড়ানো।</p></div>
+        <div class="impact-card"><strong>2.c</strong><h3>বাজারের তথ্য</h3><p>বিভিন্ন এলাকার দাম ও চাহিদার তথ্য সংগ্রহকারী দলের কাছে সহজে পৌঁছে দেওয়া।</p></div>
+        <div class="impact-card"><strong>৳0</strong><h3>কৃষকের অংশগ্রহণ ফি</h3><p>কৃষকদের কোনো নিবন্ধন ফি, মাসিক ফি বা লেনদেন কমিশন দিতে হবে না। ব্যবসায়ীরা সমন্বয় সেবার মূল্য দেবেন।</p></div>
+      </div>
+      <p style="font-size:10px;color:#a9bcae;margin-top:18px">এখানে দেখানো প্রভাবের সূচকগুলো ভবিষ্যতে অগ্রগতি মাপার পরিকল্পনা; এগুলো অর্জিত ফলাফলের দাবি নয়।</p>
+    </div>
+  </section>
+  <section class="cta"><div class="container cta-inner"><div><h2>প্রতিটি ফসলের ন্যায্য মূল্য নিশ্চিত করতে এগিয়ে আসুন।</h2><p>সমন্বিত কৃষিপণ্য সরবরাহব্যবস্থা কীভাবে কাজ করতে পারে, দেখে নিন।</p></div><button class="btn btn-green" onclick="showDashboard()">ব্যবসায়ী ড্যাশবোর্ড খুলুন ↗</button></div></section>
+  <footer class="footer"><div class="container footer-inner"><div class="brand"><span class="brand-mark">✳</span> আমারকৃষি</div><div>বাংলাদেশের কৃষিপণ্য সরবরাহব্যবস্থাকে আরও সংযুক্ত করতে তৈরি।</div><div>প্রদর্শনীর প্রোটোটাইপ · নমুনা তথ্য</div></div></footer>
+</div>
+
+<div id="app" class="hidden">
+ <div class="dash-shell">
+  <aside class="sidebar" id="sidebar">
+   <div class="brand"><span class="brand-mark">✳</span> আমারকৃষি</div>
+   <div class="side-label">কর্মক্ষেত্র</div>
+   <button class="side-link active" data-view="overview"><span class="ico">▦</span> এক নজরে</button>
+   <button class="side-link" data-view="farmers"><span class="ico">♧</span> কৃষক</button>
+   <button class="side-link" data-view="demands"><span class="ico">▤</span> ক্রেতার চাহিদা</button>
+   <button class="side-link" data-view="matching"><span class="ico">⤳</span> ফসল সংগ্রহের মিল</button>
+   <button class="side-link" data-view="orders"><span class="ico">▣</span> অর্ডার ও পরিবহন</button>
+   <div class="side-label">বিশ্লেষণ</div>
+   <button class="side-link" data-view="market"><span class="ico">⌁</span> বাজারদর ও তথ্য</button>
+   <button class="side-link" data-view="impactdash"><span class="ico">✳</span> প্রভাব ও টেকসই উন্নয়ন লক্ষ্য</button>
+   <div class="sidebar-bottom">কৃষকের অংশগ্রহণ<br><b style="color:#e1ebdf">বিনামূল্যে ব্যবহার · ফোনকলের সুবিধা</b><br><br><span style="color:#88a18e">ফোনে তথ্য জানানোর ব্যবস্থা · ভবিষ্যৎ পরিকল্পনা</span></div>
+  </aside>
+  <main class="main">
+   <header class="topbar"><div class="crumb"><button class="mobile-menu" onclick="toggleSidebar()">☰</button><button class="small-btn home-return" onclick="showLanding()">← মূল পাতায় ফিরুন</button>&nbsp; <span class="crumb-sep">/</span> &nbsp;<b id="crumb">এক নজরে</b></div><div class="top-right"><span style="font-size:11px;color:var(--muted)">পরিচালনা দল</span><div class="avatar">OT</div></div></header>
+   <div class="dash-content">
+    <section class="section-view active" id="view-overview">
+     <div class="page-head"><div><h1>স্বাগতম, পরিচালনা দল</h1><p>আপনার সরবরাহব্যবস্থার বর্তমান চিত্র এক নজরে দেখুন।</p></div><div class="page-actions"><button class="small-btn" onclick="toast('Report preview is ready in this demo.')">↓ প্রতিবেদন ডাউনলোড</button><button class="btn btn-green" onclick="go('demands')">＋ চাহিদা যোগ করুন</button></div></div>
+     <div class="kpi-grid">
+      <div class="kpi"><div class="kpi-top">নিবন্ধিত কৃষক <span class="kpi-icon">♧</span></div><strong>1,284</strong><div class="trend">↑ 8.4% <span style="color:var(--muted)">গত মাসের তুলনায়</span></div></div>
+      <div class="kpi"><div class="kpi-top">বিক্রির জন্য ফসল <span class="kpi-icon">🌾</span></div><strong>86.4 <small style="font:500 12px 'DM Sans'">টন</small></strong><div class="trend">↑ 12.1% <span style="color:var(--muted)">গত সপ্তাহের তুলনায়</span></div></div>
+      <div class="kpi"><div class="kpi-top">চলমান ক্রেতার চাহিদা <span class="kpi-icon">▤</span></div><strong>32</strong><div class="trend">↑ ৪টি নতুন <span style="color:var(--muted)">আজ</span></div></div>
+      <div class="kpi"><div class="kpi-top">চলমান অর্ডার <span class="kpi-icon">▣</span></div><strong>18</strong><div class="trend down">৩টিতে নজর দেওয়া দরকার</div></div>
+     </div>
+     <div class="dash-grid">
+      <div class="panel"><div class="panel-head"><h3>ফসল সংগ্রহের পরিমাণ</h3><div class="chart-legend"><span><i class="legend-dot"></i> এই মাস</span><span><i class="legend-dot gold"></i> আগের সময়</span></div></div>
+       <div class="chart"><svg viewBox="0 0 600 190" preserveAspectRatio="none"><defs><linearGradient id="area" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#82a96c" stop-opacity=".25"/><stop offset="1" stop-color="#82a96c" stop-opacity="0"/></linearGradient></defs><g stroke="#edf0eb" stroke-width="1"><path d="M0 25H600M0 70H600M0 115H600M0 160H600"/></g><path d="M0 135 C40 130 50 110 90 116 S150 95 180 105 S240 68 270 80 S330 55 360 73 S420 35 450 53 S520 30 600 20 L600 175 L0 175Z" fill="url(#area)"/><path d="M0 135 C40 130 50 110 90 116 S150 95 180 105 S240 68 270 80 S330 55 360 73 S420 35 450 53 S520 30 600 20" fill="none" stroke="#719b5b" stroke-width="3" stroke-linecap="round"/><path d="M0 150 C40 145 50 138 90 142 S150 120 180 130 S240 105 270 118 S330 90 360 104 S420 80 450 94 S520 72 600 66" fill="none" stroke="#d9a441" stroke-width="2" stroke-dasharray="5 5" stroke-linecap="round"/></svg></div><div class="chart-labels"><span>01 নভে.</span><span>05 নভে.</span><span>10 নভে.</span><span>15 নভে.</span><span>20 নভে.</span><span>25 নভে.</span><span>30 নভে.</span></div></div>
+      <div class="panel"><div class="panel-head"><h3>ক্রেতার চাহিদা</h3><a class="muted-link" href="#" onclick="go('demands');return false">সব দেখুন →</a></div><div class="demand-list">
+       <div class="demand-row"><div class="demand-info"><div class="crop-icon">🥔</div><div><b>আলু · Grade A</b><small>FreshMart · Dhaka</small></div></div><div class="demand-qty">1,000 kg<small><span class="status pending">মিল খোঁজা হচ্ছে</span></small></div></div>
+       <div class="demand-row"><div class="demand-info"><div class="crop-icon">🍅</div><div><b>টমেটো · Grade A</b><small>City Grocers · Dhaka</small></div></div><div class="demand-qty">600 kg<small><span class="status">খোলা</span></small></div></div>
+       <div class="demand-row"><div class="demand-info"><div class="crop-icon">🧅</div><div><b>পেঁয়াজ · Standard</b><small>Rahman Traders · Narayanganj</small></div></div><div class="demand-qty">2,000 kg<small><span class="status">খোলা</span></small></div></div>
+       <div class="demand-row"><div class="demand-info"><div class="crop-icon">🥬</div><div><b>বাঁধাকপি · Grade A</b><small>Fresh Basket · Dhaka</small></div></div><div class="demand-qty">450 kg<small><span class="status pending">যাচাই চলছে</span></small></div></div>
+      </div></div>
+     </div>
+     <div class="panel"><div class="panel-head"><h3>কৃষকদের সাম্প্রতিক তথ্য</h3><a class="muted-link" href="#" onclick="go('farmers');return false">কৃষক তালিকা →</a></div><div class="table-wrap"><table><thead><tr><th>কৃষক</th><th>এলাকা</th><th>ফসল</th><th>পরিমাণ</th><th>সম্ভাব্য দাম</th><th>অবস্থা</th></tr></thead><tbody>
+      <tr><td><div class="person"><div class="person-avatar">RU</div><div><b>Rahim Uddin</b><small>তথ্য যাচাইকৃত</small></div></div></td><td>Bogura</td><td>আলু</td><td>200 kg</td><td>৳22/kg</td><td><span class="status">পাওয়া যাচ্ছে</span></td></tr>
+      <tr><td><div class="person"><div class="person-avatar">KM</div><div><b>Karim Mia</b><small>তথ্য যাচাইকৃত</small></div></div></td><td>Rangpur</td><td>আলু</td><td>250 kg</td><td>৳23/kg</td><td><span class="status">পাওয়া যাচ্ছে</span></td></tr>
+      <tr><td><div class="person"><div class="person-avatar">SG</div><div><b>Salma Begum</b><small>যাচাই বাকি</small></div></div></td><td>Munshiganj</td><td>টমেটো</td><td>180 kg</td><td>৳34/kg</td><td><span class="status pending">যাচাই চলছে</span></td></tr>
+     </tbody></table></div></div>
+    </section>
+    <section class="section-view" id="view-farmers">
+     <div class="page-head"><div><h1>কৃষক তালিকা</h1><p>কৃষকের পরিচিতি, ফসলের পরিমাণ ও তথ্য যাচাই করুন।</p></div><div class="page-actions"><button class="btn btn-green" onclick="openModal('farmer')">＋ কৃষক যোগ করুন</button></div></div>
+     <div class="panel"><div class="toolbar"><input class="search" id="farmerSearch" placeholder="Search farmer, district or crop..." oninput="filterTable('farmerSearch','farmersTable')"><span class="status">১,২৮৪ জন কৃষক · নমুনা তথ্য</span></div><div class="table-wrap"><table id="farmersTable"><thead><tr><th>কৃষক</th><th>এলাকা</th><th>ফসল</th><th>পরিমাণ</th><th>সম্ভাব্য দাম</th><th>ফসল তোলার সময়</th><th>অবস্থা</th></tr></thead><tbody>
+      <tr><td><div class="person"><div class="person-avatar">RU</div><div><b>Rahim Uddin</b><small>AG-1024</small></div></div></td><td>Bogura</td><td>আলু</td><td>200 kg</td><td>৳22/kg</td><td>৮ ডিসেম্বর</td><td><span class="status">যাচাইকৃত</span></td></tr>
+      <tr><td><div class="person"><div class="person-avatar">KM</div><div><b>Karim Mia</b><small>AG-1025</small></div></div></td><td>Rangpur</td><td>আলু</td><td>250 kg</td><td>৳23/kg</td><td>৯ ডিসেম্বর</td><td><span class="status">যাচাইকৃত</span></td></tr>
+      <tr><td><div class="person"><div class="person-avatar">AG</div><div><b>Abdul Gani</b><small>AG-1026</small></div></div></td><td>Rajshahi</td><td>আলু</td><td>300 kg</td><td>৳21/kg</td><td>১০ ডিসেম্বর</td><td><span class="status">যাচাইকৃত</span></td></tr>
+      <tr><td><div class="person"><div class="person-avatar">JH</div><div><b>Jamal Hossain</b><small>AG-1027</small></div></div></td><td>Bogura</td><td>আলু</td><td>250 kg</td><td>৳22/kg</td><td>১০ ডিসেম্বর</td><td><span class="status">যাচাইকৃত</span></td></tr>
+      <tr><td><div class="person"><div class="person-avatar">SB</div><div><b>Salma Begum</b><small>AG-1028</small></div></div></td><td>Munshiganj</td><td>টমেটো</td><td>180 kg</td><td>৳34/kg</td><td>৭ ডিসেম্বর</td><td><span class="status pending">যাচাই চলছে</span></td></tr>
+      <tr><td><div class="person"><div class="person-avatar">MS</div><div><b>Mahmud Sarker</b><small>AG-1029</small></div></div></td><td>Dinajpur</td><td>পেঁয়াজ</td><td>420 kg</td><td>৳31/kg</td><td>১১ ডিসেম্বর</td><td><span class="status">যাচাইকৃত</span></td></tr>
+     </tbody></table></div></div><div class="panel saved-panel" style="margin-top:15px"><div class="panel-head"><h3>নতুন যোগ করা কৃষক</h3><span class="status">এই ব্রাউজারে সংরক্ষিত</span></div><div class="table-wrap"><table id="savedকৃষকTable"><thead><tr><th>কৃষক</th><th>এলাকা</th><th>ফসল</th><th>পরিমাণ</th><th>দাম</th><th>ফসল তোলার সময়</th><th>অবস্থা</th></tr></thead><tbody id="savedকৃষকBody"><tr><td colspan="7" style="color:#8b968e">এখনো নতুন কোনো কৃষকের তথ্য যোগ করা হয়নি। “কৃষক যোগ করুন” বাটনে চাপ দিন।</td></tr></tbody></table></div></div>
+    </section>
+    <section class="section-view" id="view-demands">
+     <div class="page-head"><div><h1>ক্রেতার চাহিদা</h1><p>ক্রেতার কী পণ্য, কতটুকু, কখন এবং কোথায় দরকার—তার তথ্য রাখুন।</p></div><button class="btn btn-green" onclick="openModal('demand')">＋ চাহিদা যোগ করুন</button></div>
+     <div class="panel"><div class="toolbar"><input class="search" placeholder="Search buyer or crop..." oninput="filterTableInput(this,'demandsTable')"><span class="status">৩২টি চলমান চাহিদা</span></div><div class="table-wrap"><table id="demandsTable"><thead><tr><th>ক্রেতা</th><th>পণ্য / মান</th><th>পরিমাণ</th><th>লক্ষ্য দাম</th><th>পৌঁছানোর স্থান</th><th>প্রয়োজনের তারিখ</th><th>অবস্থা</th><th></th></tr></thead><tbody>
+      <tr><td><b>FreshMart</b><br><small>খুচরা বিক্রেতা প্রতিষ্ঠান</small></td><td>আলু · Grade A</td><td>1,000 kg</td><td>৳28–30/kg</td><td>Dhaka</td><td>৯ ডিসেম্বর</td><td><span class="status pending">মিল খোঁজা হচ্ছে</span></td><td><button class="small-btn" onclick="go('matching')">মিল খুঁজুন</button></td></tr>
+      <tr><td><b>City Grocers</b><br><small>খুচরা বিক্রেতা</small></td><td>টমেটো · Grade A</td><td>600 kg</td><td>৳40–44/kg</td><td>Dhaka</td><td>১০ ডিসেম্বর</td><td><span class="status">খোলা</span></td><td><button class="small-btn" onclick="toast('চাহিদা details opened in demo.')">দেখুন</button></td></tr>
+      <tr><td><b>Rahman Traders</b><br><small>পাইকারি ব্যবসায়ী</small></td><td>পেঁয়াজ · Standard</td><td>2,000 kg</td><td>৳36–38/kg</td><td>Narayanganj</td><td>১১ ডিসেম্বর</td><td><span class="status">খোলা</span></td><td><button class="small-btn" onclick="toast('চাহিদা details opened in demo.')">দেখুন</button></td></tr>
+      <tr><td><b>Fresh Basket</b><br><small>পণ্য পরিবেশক</small></td><td>বাঁধাকপি · Grade A</td><td>450 kg</td><td>৳24–26/kg</td><td>Dhaka</td><td>Dec 12</td><td><span class="status pending">যাচাই চলছে</span></td><td><button class="small-btn" onclick="toast('চাহিদা details opened in demo.')">দেখুন</button></td></tr>
+     </tbody></table></div></div><div class="panel saved-panel" style="margin-top:15px"><div class="panel-head"><h3>নতুন সংরক্ষিত চাহিদা</h3><span class="status">এই ব্রাউজারে সংরক্ষিত</span></div><div class="table-wrap"><table><thead><tr><th>ক্রেতা</th><th>পণ্য</th><th>পরিমাণ</th><th>লক্ষ্য দাম</th><th>গন্তব্য</th><th>প্রয়োজনের তারিখ</th><th>অবস্থা</th></tr></thead><tbody id="savedচাহিদাsBody"><tr><td colspan="7" style="color:#8b968e">এখনো নতুন কোনো চাহিদা যোগ করা হয়নি। “চাহিদা যোগ করুন” বাটনে চাপ দিন।</td></tr></tbody></table></div></div>
+    </section>
+    <section class="section-view" id="view-matching">
+     <div class="page-head"><div><h1>ফসল সংগ্রহের মিল</h1><p>একাধিক কৃষকের ফসল একত্র করে ক্রেতার চাহিদা পূরণের পরিকল্পনা করুন।</p></div></div>
+     <div class="match-layout"><div class="panel"><div class="panel-head"><h3>FreshMart · আলু · Grade A</h3><span class="status pending">নিশ্চিতকরণের অপেক্ষায়</span></div><div class="kpi-grid" style="grid-template-columns:repeat(3,1fr);margin-bottom:15px"><div class="kpi"><div class="kpi-top">চাহিদা</div><strong>1,000 <small style="font:500 11px 'DM Sans'">kg</small></strong></div><div class="kpi"><div class="kpi-top">নির্বাচিত সরবরাহ</div><strong id="selectedQty">1,000 <small style="font:500 11px 'DM Sans'">kg</small></strong></div><div class="kpi"><div class="kpi-top">চাহিদা পূরণ</div><strong id="fulfilment">100%</strong></div></div>
+      <div class="table-wrap"><table id="matchingTable"><thead><tr><th></th><th>কৃষক</th><th>এলাকা</th><th>পরিমাণ</th><th>প্রতি কেজির দাম</th><th>মোট দাম</th></tr></thead><tbody>
+       <tr data-qty="200" data-price="22"><td><input type="checkbox" checked onchange="recalculateMatching()"></td><td><b>Rahim Uddin</b></td><td>Bogura</td><td>200 kg</td><td>৳22</td><td>৳4,400</td></tr>
+       <tr data-qty="250" data-price="23"><td><input type="checkbox" checked onchange="recalculateMatching()"></td><td><b>Karim Mia</b></td><td>Rangpur</td><td>250 kg</td><td>৳23</td><td>৳5,750</td></tr>
+       <tr data-qty="300" data-price="21"><td><input type="checkbox" checked onchange="recalculateMatching()"></td><td><b>Abdul Gani</b></td><td>Rajshahi</td><td>300 kg</td><td>৳21</td><td>৳6,300</td></tr>
+       <tr data-qty="250" data-price="22"><td><input type="checkbox" checked onchange="recalculateMatching()"></td><td><b>Jamal Hossain</b></td><td>Bogura</td><td>250 kg</td><td>৳22</td><td>৳5,500</td></tr>
+      </tbody></table></div><div class="mini-stat"><span>সরবরাহের পরিমাণ</span><b id="fulfilText">1,000 / 1,000 kg</b></div><div class="progress"><span id="fulfilBar" style="width:100%"></span></div>
+     </div><div class="panel"><div class="panel-head"><h3>ফসল সংগ্রহের হিসাব</h3></div><div class="summary-box"><small>কৃষকদের কাছ থেকে ফসল কেনার সম্ভাব্য খরচ</small><strong id="purchaseCost">৳21,950</strong><p>নির্বাচিত কৃষকের পরিমাণ ও সম্ভাব্য দামের ভিত্তিতে</p></div><div class="summary-box"><small>ক্রেতার নির্ধারিত দামের সীমা</small><strong>৳28–30/kg</strong><p>পৌঁছানোর স্থান · ঢাকা</p></div><div class="field"><label>প্রস্তাবিত সংগ্রহের হিসাব</label><input value="AG-PO-2026-041" readonly></div><div class="field"><label>পরিচালনা দলের নোট</label><input placeholder="Add a note for the team"></div><button class="btn btn-green" style="width:100%" onclick="createOrder()">ফসল সংগ্রহের অর্ডার তৈরি করুন →</button><p style="font-size:9px;color:var(--muted);line-height:1.5">এটি প্রদর্শনীর নমুনা কাজ। কোনো প্রকৃত কৃষক বা ক্রেতার কাছে অর্ডার পাঠানো হয় না।</p></div></div>
+    </section>
+    <section class="section-view" id="view-orders">
+     <div class="page-head"><div><h1>অর্ডার ও পরিবহন</h1><p>ফসল সংগ্রহ, মান যাচাই, পরিবহন ও পৌঁছে দেওয়ার অগ্রগতি দেখুন।</p></div><button class="small-btn" onclick="toast('Export prepared in demo mode.')">↓ ডাউনলোড</button></div>
+     <div class="kpi-grid"><div class="kpi"><div class="kpi-top">সংগ্রহ চলছে</div><strong>06</strong><div class="trend">কৃষকের সম্মতি</div></div><div class="kpi"><div class="kpi-top">সংগ্রহের সময় নির্ধারিত</div><strong>04</strong><div class="trend">আগামী ৪৮ ঘণ্টায়</div></div><div class="kpi"><div class="kpi-top">পথে আছে</div><strong>05</strong><div class="trend">পৌঁছে দেওয়া হচ্ছে</div></div><div class="kpi"><div class="kpi-top">বিশেষ নজর দরকার</div><strong>03</strong><div class="trend down">যাচাই প্রয়োজন</div></div></div>
+     <div class="panel"><div class="panel-head"><h3>চলমান সংগ্রহের অর্ডার</h3><span class="status transit">ধাপে ধাপে অগ্রগতি · নমুনা তথ্য</span></div><div class="table-wrap"><table><thead><tr><th>অর্ডার নম্বর</th><th>ক্রেতা</th><th>পণ্য</th><th>পরিমাণ</th><th>সংগ্রহ</th><th>পৌঁছে দেওয়া</th><th>অবস্থা</th><th></th></tr></thead><tbody>
+      <tr><td><b>AG-PO-041</b></td><td>FreshMart</td><td>আলু · Grade A</td><td>1,000 kg</td><td>৮ ডিসেম্বর</td><td>Dhaka · ৯ ডিসেম্বর</td><td><span class="status pending">নিশ্চিত হচ্ছে</span></td><td><button class="small-btn" onclick="toast('Order detail panel opened in demo.')">বিস্তারিত</button></td></tr>
+      <tr><td><b>AG-PO-039</b></td><td>City Grocers</td><td>টমেটো · Grade A</td><td>600 kg</td><td>৬ ডিসেম্বর</td><td>Dhaka · ৭ ডিসেম্বর</td><td><span class="status transit">পথে আছে</span></td><td><button class="small-btn" onclick="toast('Order detail panel opened in demo.')">বিস্তারিত</button></td></tr>
+      <tr><td><b>AG-PO-036</b></td><td>Rahman Traders</td><td>পেঁয়াজ · Standard</td><td>1,800 kg</td><td>৫ ডিসেম্বর</td><td>Narayanganj · ৬ ডিসেম্বর</td><td><span class="status">পৌঁছে দেওয়া হয়েছে</span></td><td><button class="small-btn" onclick="toast('Order detail panel opened in demo.')">বিস্তারিত</button></td></tr>
+      </tbody></table></div></div>
+     <div class="panel" style="margin-top:15px"><div class="panel-head"><h3>অর্ডারের ধাপসমূহ</h3><span class="muted-link">AG-PO-041 · নমুনা তথ্য</span></div><div style="display:grid;grid-template-columns:repeat(5,1fr);gap:10px">
+      <div><div class="step-num">✓</div><b style="font-size:10px;display:block;margin-top:9px">অর্ডার তৈরি</b><small style="color:var(--muted);font-size:9px">Dec 04</small></div><div><div class="step-num">2</div><b style="font-size:10px;display:block;margin-top:9px">কৃষকের সম্মতি</b><small style="color:var(--muted);font-size:9px">চলমান</small></div><div><div class="step-num" style="background:#f3f3ef;color:#9ba39b">3</div><b style="font-size:10px;display:block;margin-top:9px">মান ও ওজন যাচাই</b><small style="color:var(--muted);font-size:9px">পরবর্তী ধাপ</small></div><div><div class="step-num" style="background:#f3f3ef;color:#9ba39b">4</div><b style="font-size:10px;display:block;margin-top:9px">পথে আছে</b><small style="color:var(--muted);font-size:9px">পরবর্তী ধাপ</small></div><div><div class="step-num" style="background:#f3f3ef;color:#9ba39b">5</div><b style="font-size:10px;display:block;margin-top:9px">পৌঁছে দেওয়া ও হিসাব সম্পন্ন</b><small style="color:var(--muted);font-size:9px">পরবর্তী ধাপ</small></div>
+     </div></div>
+    </section>
+    <section class="section-view" id="view-market">
+     <div class="page-head"><div><h1>বাজারদর ও তথ্য</h1><p>ফসল সংগ্রহের সিদ্ধান্ত নিতে সহায়ক সম্ভাব্য বাজারতথ্য।</p></div></div>
+     <div class="kpi-grid"><div class="kpi"><div class="kpi-top">আলু · Bogura</div><strong>৳22.0</strong><div class="trend">প্রতি কেজি · নমুনা তথ্য</div></div><div class="kpi"><div class="kpi-top">আলু · Rangpur</div><strong>৳23.0</strong><div class="trend">প্রতি কেজি · নমুনা তথ্য</div></div><div class="kpi"><div class="kpi-top">আলু · Rajshahi</div><strong>৳21.0</strong><div class="trend">প্রতি কেজি · নমুনা তথ্য</div></div><div class="kpi"><div class="kpi-top">ক্রেতার লক্ষ্য দাম · ঢাকা</div><strong>৳28–30</strong><div class="trend">প্রতি কেজি · নমুনা তথ্য</div></div></div>
+     <div class="dash-grid"><div class="panel"><div class="panel-head"><h3>এলাকাভেদে ফসলের সম্ভাব্য দাম</h3><span class="status pending">শুধু নমুনা তথ্য</span></div><div class="table-wrap"><table><thead><tr><th>ফসল</th><th>এলাকা</th><th>সম্ভাব্য দাম</th><th>ক্রেতার লক্ষ্য দাম</th><th>দামের পার্থক্য</th></tr></thead><tbody><tr><td>আলু</td><td>Bogura</td><td>৳22/kg</td><td>৳28–30/kg</td><td style="color:#57834d">৳6–8</td></tr><tr><td>আলু</td><td>Rangpur</td><td>৳23/kg</td><td>৳28–30/kg</td><td style="color:#57834d">৳5–7</td></tr><tr><td>আলু</td><td>Rajshahi</td><td>৳21/kg</td><td>৳28–30/kg</td><td style="color:#57834d">৳7–9</td></tr><tr><td>টমেটো</td><td>Munshiganj</td><td>৳34/kg</td><td>৳40–44/kg</td><td style="color:#57834d">৳6–10</td></tr></tbody></table></div></div>
+      <div class="panel"><div class="panel-head"><h3>ফসল সংগ্রহের খরচের হিসাব</h3></div><div class="demand-list"><div><div class="mini-stat"><span>কৃষকের কাছ থেকে কেনা</span><b>৳21,950</b></div><div class="progress"><span style="width:72%"></span></div></div><div><div class="mini-stat"><span>সম্ভাব্য পরিবহন খরচ</span><b>৳4,200</b></div><div class="progress"><span style="width:18%;background:#d9a441"></span></div></div><div><div class="mini-stat"><span>বাছাই ও মান যাচাই</span><b>৳1,100</b></div><div class="progress"><span style="width:10%;background:#9bb9a0"></span></div></div></div><p style="font-size:9px;color:var(--muted);line-height:1.6;margin-top:18px">১,০০০ কেজি আলু সংগ্রহের উদাহরণ ধরে খরচ দেখানো হয়েছে। এটি প্রকৃত দরপত্র বা নিশ্চিত লাভের হিসাব নয়।</p></div></div>
+    </section>
+    <section class="section-view" id="view-impactdash">
+     <div class="page-head"><div><h1>প্রভাব ও টেকসই উন্নয়ন লক্ষ্যের সম্পর্ক</h1><p>বাজারব্যবস্থার উন্নত সমন্বয় কীভাবে ক্ষুদ্র কৃষকদের সহায়তা করতে পারে।</p></div></div>
+     <div class="dash-grid"><div class="panel" style="background:#173c2b;color:white"><div class="kicker">প্রধান সম্পর্ক</div><h2 style="font-size:36px;color:#d9e8a8;margin:15px 0 6px">টেকসই উন্নয়ন লক্ষ্য ২ · লক্ষ্য ২.৩</h2><p style="font-size:12px;color:#d2dfd5;line-height:1.8">ক্ষুদ্র খাদ্য উৎপাদকদের উৎপাদনশীলতা ও আয় বাড়ানো; বাজার, জ্ঞান ও পণ্যের মূল্য বাড়ানোর সুযোগে সমান প্রবেশাধিকার নিশ্চিত করা।</p><span class="status" style="background:#d9e8a8;color:#173c2b">কাজের সঙ্গে সরাসরি সম্পর্ক</span></div><div class="panel"><div class="kicker">সহায়ক সম্পর্ক</div><h2 style="font-size:36px;color:var(--forest);margin:15px 0 6px">টেকসই উন্নয়ন লক্ষ্য ২ · লক্ষ্য ২.c</h2><p style="font-size:12px;color:var(--muted);line-height:1.8">খাদ্যপণ্যের বাজারব্যবস্থা সচল রাখা এবং সময়মতো বাজারতথ্য পাওয়ার সুযোগ বাড়ানো।</p><span class="status">বাজারের তথ্য</span></div></div>
+     <div class="panel" style="margin-top:15px"><div class="panel-head"><h3>যে বিষয়গুলো দিয়ে অগ্রগতি মাপা হবে</h3><span class="status pending">পরীক্ষা করে লক্ষ্য নির্ধারণ করা হবে</span></div><div class="table-wrap"><table><thead><tr><th>পরিমাপের বিষয়</th><th>যে পরিবর্তন চাই</th><th>কেন গুরুত্বপূর্ণ</th></tr></thead><tbody><tr><td>কৃষকের হাতে পাওয়া বিক্রয়মূল্য</td><td>বাড়ানো</td><td>ব্যবসায়িক ক্রেতার কাছে পৌঁছানোর সুযোগ ও দামের স্বচ্ছতা বাড়ানো</td></tr><tr><td>ক্রেতা খুঁজে পেতে সময়</td><td>কমানো</td><td>ফসল তোলা ও বিক্রির মধ্যকার অনিশ্চয়তা কমানো</td></tr><tr><td>প্রতি অর্ডারে সমন্বয় খরচ</td><td>কমানো</td><td>ফসল একত্র করা ও সরবরাহের কাজ আরও দক্ষ করা</td></tr><tr><td>চাহিদা অনুযায়ী ফসল সরবরাহের হার</td><td>বাড়ানো</td><td>একাধিক ক্ষুদ্র কৃষকের কাছ থেকে নির্ভরযোগ্য সরবরাহ</td></tr><tr><td>সঠিকভাবে পণ্য পৌঁছানোর হার</td><td>বাড়ানো</td><td>ফসল সংগ্রহ, মান যাচাই ও পরিবহন ব্যবস্থার উন্নতি</td></tr></tbody></table></div></div>
+     <div class="panel" style="margin-top:15px"><div class="panel-head"><h3>কৃষকের অংশগ্রহণের পদ্ধতি</h3><span class="status">বিনামূল্যে অংশগ্রহণ</span></div><p style="font-size:12px;color:var(--muted);line-height:1.8;margin:0">কৃষকদের কাছ থেকে কোনো মাসিক ফি বা লেনদেন কমিশন নেওয়া হবে না। ভবিষ্যতে সাধারণ ফোনকলের মাধ্যমে কৃষকেরা ফসলের তথ্য জানাতে ও সহায়তা পেতে পারবেন। The AI voice layer is a future integration—not a working feature in this prototype.</p></div>
+    </section>
+   </div>
+  </main>
+ </div>
+</div>
+
+<div class="modal-backdrop" id="modalBackdrop" onclick="if(event.target===this)closeModal()">
+ <div class="modal-card">
+  <div class="modal-head"><div><div class="kicker" id="modalKicker">নতুন তথ্য</div><h2 id="modalTitle">কৃষক যোগ করুন</h2></div><button class="modal-close" onclick="closeModal()">×</button></div>
+  <form id="recordForm" onsubmit="saveRecord(event)">
+   <div id="farmerFields" class="form-grid">
+    <div class="field"><label>কৃষকের নাম *</label><input name="name" required placeholder="e.g. Hasan Ali"></div>
+    <div class="field"><label>জেলা *</label><input name="location" required placeholder="e.g. Bogura"></div>
+    <div class="field"><label>ফসল *</label><select name="crop" required><option value="">ফসল বেছে নিন</option><option>আলু</option><option>টমেটো</option><option>পেঁয়াজ</option><option>ধান</option><option>বাঁধাকপি</option><option>বেগুন</option></select></div>
+    <div class="field"><label>বিক্রির জন্য পরিমাণ (কেজি) *</label><input name="quantity" type="number" min="1" required placeholder="250"></div>
+    <div class="field"><label>সম্ভাব্য দাম (টাকা/কেজি)</label><input name="price" type="number" min="0" placeholder="22"></div>
+    <div class="field"><label>ফসল তোলার সম্ভাব্য তারিখ</label><input name="harvest" type="date"></div>
+    <div class="field"><label>মোবাইল নম্বর</label><input name="phone" type="tel" placeholder="01XXXXXXXXX"></div>
+    <div class="field"><label>তথ্য যাচাই</label><select name="status"><option>যাচাই বাকি</option><option>যাচাইকৃত</option></select></div>
+   </div>
+   <div id="demandFields" class="form-grid hidden">
+    <div class="field"><label>ক্রেতা / প্রতিষ্ঠানের নাম *</label><input name="buyer" required placeholder="e.g. Green Basket"></div>
+    <div class="field"><label>পণ্য *</label><select name="product" required><option value="">ফসল বেছে নিন</option><option>আলু</option><option>টমেটো</option><option>পেঁয়াজ</option><option>ধান</option><option>বাঁধাকপি</option><option>বেগুন</option></select></div>
+    <div class="field"><label>প্রয়োজনীয় পরিমাণ (কেজি) *</label><input name="demandQty" type="number" min="1" required placeholder="500"></div>
+    <div class="field"><label>লক্ষ্য দাম (টাকা/কেজি)</label><input name="targetPrice" placeholder="28–30"></div>
+    <div class="field"><label>পৌঁছে দেওয়ার স্থান *</label><input name="destination" required placeholder="Dhaka"></div>
+    <div class="field"><label>যে তারিখের মধ্যে দরকার</label><input name="dueDate" type="date"></div>
+   </div>
+   <div class="modal-actions"><button type="button" class="small-btn" onclick="closeModal()">বাতিল</button><button type="submit" class="btn btn-green">তথ্য সংরক্ষণ করুন</button></div>
+  </form>
+ </div>
+</div>
+
+<div class="toast" id="toast"></div>
+<script>
+function setPortalView(view){
+ const landing=document.getElementById('landing');
+ const app=document.getElementById('app');
+ if(!landing||!app)return;
+ const dashboard=view==='dashboard';
+ landing.classList.toggle('hidden',dashboard);
+ app.classList.toggle('hidden',!dashboard);
+ if(dashboard){
+  document.querySelectorAll('.section-view').forEach(x=>x.classList.remove('active'));
+  const overview=document.getElementById('view-overview');
+  if(overview)overview.classList.add('active');
+  document.querySelectorAll('.side-link').forEach(x=>x.classList.toggle('active',x.dataset.view==='overview'));
+  const crumb=document.getElementById('crumb');if(crumb)crumb.textContent='এক নজরে';
+  renderসংরক্ষিতকৃষক();renderসংরক্ষিতচাহিদাs();
+ }
+ document.getElementById('sidebar')?.classList.remove('open');
+ window.scrollTo({top:0,behavior:'instant'});
+}
+function showDashboard(){if(location.hash!=='#trader')history.pushState({portal:'dashboard'},'', '#trader');setPortalView('dashboard')}
+function showLanding(){if(location.hash!=='#home')history.pushState({portal:'landing'},'', '#home');setPortalView('landing')}
+window.addEventListener('popstate',()=>setPortalView(location.hash==='#trader'?'dashboard':'landing'));
+window.addEventListener('hashchange',()=>{if(location.hash==='#trader'||location.hash==='#home')setPortalView(location.hash==='#trader'?'dashboard':'landing')});
+function go(view){document.querySelectorAll('.section-view').forEach(x=>x.classList.remove('active'));document.getElementById('view-'+view).classList.add('active');document.querySelectorAll('.side-link').forEach(x=>x.classList.toggle('active',x.dataset.view===view));let labels={overview:'এক নজরে',farmers:'কৃষক',demands:'ক্রেতার চাহিদা',matching:'ফসল সংগ্রহের মিল',orders:'অর্ডার ও পরিবহন',market:'বাজারদর ও তথ্য',impactdash:'প্রভাব ও টেকসই উন্নয়ন লক্ষ্য'};document.getElementById('crumb').textContent=labels[view];document.getElementById('sidebar').classList.remove('open');window.scrollTo(0,0)}
+document.querySelectorAll('.side-link').forEach(b=>b.addEventListener('click',()=>go(b.dataset.view)));
+function toggleSidebar(){document.getElementById('sidebar').classList.toggle('open')}
+function toast(msg){let t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>t.classList.remove('show'),2600)}
+function filterTable(inputId,tableId){let q=document.getElementById(inputId).value.toLowerCase();document.querySelectorAll('#'+tableId+' tbody tr').forEach(r=>r.style.display=r.innerText.toLowerCase().includes(q)?'':'none')}
+function filterTableInput(input,tableId){let q=input.value.toLowerCase();document.querySelectorAll('#'+tableId+' tbody tr').forEach(r=>r.style.display=r.innerText.toLowerCase().includes(q)?'':'none')}
+function recalculateMatching(){let rows=[...document.querySelectorAll('#matchingTable tbody tr')],qty=0,cost=0;rows.forEach(r=>{if(r.querySelector('input').checked){let q=+r.dataset.qty,p=+r.dataset.price;qty+=q;cost+=q*p}});let pct=Math.min(100,Math.round(qty/1000*100));document.getElementById('selectedQty').innerHTML=qty.toLocaleString()+' <small style="font:500 11px DM Sans">kg</small>';document.getElementById('fulfilment').textContent=pct+'%';document.getElementById('fulfilText').textContent=qty.toLocaleString()+' / 1,000 kg';document.getElementById('fulfilBar').style.width=pct+'%';document.getElementById('purchaseCost').textContent='৳'+cost.toLocaleString('en-US')}
+function createOrder(){let qty=+document.getElementById('selectedQty').textContent.replace(/[^\d]/g,'');if(qty<1000){toast('নির্বাচিত সরবরাহ is below the 1,000 kg demand. Add more farmers.');return}toast('Demo procurement order generated: AG-PO-2026-041');go('orders')}
+
+const STORE_KEYS={farmers:'amar-krishi_saved_farmers_v1',demands:'amar-krishi_saved_demands_v1'};
+let activeRecordType='farmer';
+function readRecords(key){try{return JSON.parse(localStorage.getItem(key)||'[]')}catch(e){return []}}
+function writeRecords(key,items){localStorage.setItem(key,JSON.stringify(items))}
+function openModal(type){
+ activeRecordType=type;const isFarmer=type==='farmer';
+ document.getElementById('modalTitle').textContent=isFarmer?'কৃষক যোগ করুন':'ক্রেতার চাহিদা যোগ করুন';
+ document.getElementById('modalKicker').textContent=isFarmer?'কৃষকের তথ্য':'ক্রেতা REQUIREMENT';
+ document.getElementById('farmerFields').classList.toggle('hidden',!isFarmer);
+ document.getElementById('demandFields').classList.toggle('hidden',isFarmer);
+ document.getElementById('recordForm').reset();
+ document.getElementById('modalBackdrop').classList.add('open');
+}
+function closeModal(){document.getElementById('modalBackdrop').classList.remove('open')}
+function saveRecord(event){
+ event.preventDefault();const form=document.getElementById('recordForm'),data=Object.fromEntries(new FormData(form).entries());
+ if(activeRecordType==='farmer'){
+  const items=readRecords(STORE_KEYS.farmers);items.unshift({...data,id:'AG-'+Date.now().toString().slice(-6),createdAt:new Date().toISOString()});writeRecords(STORE_KEYS.farmers,items);renderসংরক্ষিতকৃষক();toast('কৃষকের তথ্য এই ব্রাউজারে সংরক্ষণ করা হয়েছে।');
+ }else{
+  const items=readRecords(STORE_KEYS.demands);items.unshift({...data,id:'DM-'+Date.now().toString().slice(-6),createdAt:new Date().toISOString()});writeRecords(STORE_KEYS.demands,items);renderসংরক্ষিতচাহিদাs();toast('ক্রেতার চাহিদা এই ব্রাউজারে সংরক্ষণ করা হয়েছে।');
+ }
+ closeModal();
+}
+function renderসংরক্ষিতকৃষক(){
+ const body=document.getElementById('savedকৃষকBody');if(!body)return;const items=readRecords(STORE_KEYS.farmers);
+ body.innerHTML=items.length?items.map(x=>`<tr><td><div class="person"><div class="person-avatar">${escapeHTML((x.name||'F').split(' ').map(a=>a[0]).slice(0,2).join('').toUpperCase())}</div><div><b>${escapeHTML(x.name)}</b><small>${escapeHTML(x.id)}</small></div></div></td><td>${escapeHTML(x.location)}</td><td>${escapeHTML(x.crop)}</td><td>${Number(x.quantity).toLocaleString()} kg</td><td>${x.price?'৳'+escapeHTML(x.price)+'/kg':'—'}</td><td>${escapeHTML(x.harvest||'—')}</td><td><span class="status ${x.status==='যাচাইকৃত'?'':'pending'}">${escapeHTML(x.status||'যাচাই বাকি')}</span></td></tr>`).join(''):'<tr><td colspan="7" style="color:#8b968e">এখনো নতুন কোনো কৃষকের তথ্য যোগ করা হয়নি। “কৃষক যোগ করুন” বাটনে চাপ দিন।</td></tr>';
+}
+function renderসংরক্ষিতচাহিদাs(){
+ const body=document.getElementById('savedচাহিদাsBody');if(!body)return;const items=readRecords(STORE_KEYS.demands);
+ body.innerHTML=items.length?items.map(x=>`<tr><td><b>${escapeHTML(x.buyer)}</b></td><td>${escapeHTML(x.product)}</td><td>${Number(x.demandQty).toLocaleString()} kg</td><td>${escapeHTML(x.targetPrice||'—')}</td><td>${escapeHTML(x.destination)}</td><td>${escapeHTML(x.dueDate||'—')}</td><td><span class="status">সংরক্ষিত</span></td></tr>`).join(''):'<tr><td colspan="7" style="color:#8b968e">এখনো নতুন কোনো চাহিদা যোগ করা হয়নি। “চাহিদা যোগ করুন” বাটনে চাপ দিন।</td></tr>';
+}
+function escapeHTML(value){return String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+renderসংরক্ষিতকৃষক();renderসংরক্ষিতচাহিদাs();
+setPortalView(location.hash==='#trader'?'dashboard':'landing');
+
+</script>
+</body>
+</html>
